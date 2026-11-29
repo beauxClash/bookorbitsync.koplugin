@@ -1,0 +1,28 @@
+{
+  "schema_version": "1",
+  "repo": {
+    "id": "bookorbitsync-koplugin",
+    "name": "Sync for BookOrbit",
+    "url": "https://raw.githubusercontent.com/beauxClash/bookorbitsync.koplugin/main"
+  },
+  "packages": [
+    {
+      "id": "bookorbitsync",
+      "name": "Sync for BookOrbit",
+      "version": "0.0.0",
+      "description": "Sends reading statistics and book status, rating and review to your BookOrbit server, quietly, like Progress sync. Sets up KOReader's Progress sync for BookOrbit with one tap. Unofficial.",
+      "author": "beauxClash",
+      "category": "utility",
+      "platforms": [
+        "koreader"
+      ],
+      "dependencies": [],
+      "published_at": "",
+      "source": "https://github.com/beauxClash/bookorbitsync.koplugin",
+      "source_type": "release",
+      "source_asset": "",
+      "versions_url": "versions.json",
+      "size": "0"
+    }
+  ]
+}

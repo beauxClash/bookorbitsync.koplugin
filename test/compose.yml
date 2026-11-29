@@ -1,0 +1,33 @@
+# A throwaway BookOrbit, the version the plugin is tested against.
+name: bookorbitsync-test
+services:
+  postgres:
+    image: pgvector/pgvector:pg18
+    environment:
+      POSTGRES_USER: bookorbit
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD}
+      POSTGRES_DB: bookorbit
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U bookorbit -d bookorbit"]
+      interval: 3s
+      retries: 30
+  bookorbit:
+    image: ghcr.io/bookorbit/bookorbit:${BOOKORBIT_VERSION:-3.10.0}
+    environment:
+      NODE_ENV: production
+      PORT: 3000
+      TZ: UTC
+      POSTGRES_HOST: postgres
+      POSTGRES_USER: bookorbit
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD}
+      POSTGRES_DB: bookorbit
+      JWT_SECRET: ${JWT_SECRET}
+      SETUP_BOOTSTRAP_TOKEN: ${SETUP_BOOTSTRAP_TOKEN}
+      BOOK_REQUEST_ENCRYPTION_KEY: ${BOOK_REQUEST_ENCRYPTION_KEY}
+      APP_URL: http://bookorbit:3000
+    depends_on:
+      postgres: { condition: service_healthy }
+    volumes:
+      - ${BOOKS_DIR}:/books:ro
+    tmpfs: [/data]
+    ports: ["127.0.0.1:${BOOKORBIT_PORT:-3999}:3000"]

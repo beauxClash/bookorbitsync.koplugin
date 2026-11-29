@@ -1,0 +1,13 @@
+# Keep downloads to just the plugin. This applies to the release zip and to the
+# archives that plugin stores install from.
+.github export-ignore
+.gitattributes export-ignore
+.gitignore export-ignore
+test export-ignore
+manifest.json export-ignore
+versions.json export-ignore
+.luacheckrc export-ignore
+release-please-config.json export-ignore
+.release-please-manifest.json export-ignore
+CHANGELOG.md export-ignore
+CONTRIBUTING.md export-ignore
