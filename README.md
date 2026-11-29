@@ -9,7 +9,7 @@ Sends what you read in KOReader to your BookOrbit server:
 
 Reading progress goes through KOReader's own **Progress sync**, which works with BookOrbit. This plugin can set it up for you with one tap.
 
-That's all it does. It doesn't sync highlights or bookmarks, it has no catalog, and it doesn't add a screen or a button of its own. For browsing and downloading books, use a store plugin, such as the separate Store for BookOrbit.
+That's all it does. It doesn't sync highlights or bookmarks, it has no catalog, and it doesn't add a screen or a button of its own. For browsing and downloading books, use [Store for BookOrbit](https://github.com/beauxClash/bookorbitstore.koplugin).
 
 ## How it works
 
