@@ -1,3 +1,16 @@
 {
-  "releases": []
+  "releases": [
+    {
+      "tag_name": "v0.1.0",
+      "name": "v0.1.0",
+      "assets": [
+        {
+          "name": "bookorbitsync.koplugin-v0.1.0.zip",
+          "url": "https://github.com/beauxClash/bookorbitsync.koplugin/releases/download/v0.1.0/bookorbitsync.koplugin-v0.1.0.zip",
+          "size": 23567,
+          "digest": "sha256:c7b6b9f8f9e49d8cfe296718f951ea1239ce509bf4fc084bfdbe93d5370c7a27"
+        }
+      ]
+    }
+  ]
 }
