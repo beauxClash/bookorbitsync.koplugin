@@ -14,7 +14,7 @@ local socket = require("socket")
 local socketutil = require("socketutil")
 local util = require("util")
 
-local VERSION = "0.0.0" -- x-release-please-version
+local VERSION = "0.1.0" -- x-release-please-version
 -- Seconds; like KOReader's Progress sync.
 local BLOCK_TIMEOUT, TOTAL_TIMEOUT = 5, 15
 
